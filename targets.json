@@ -1,0 +1,4 @@
+[
+  { "path": "sample-service", "label": "sample-service" },
+  { "path": "sample-service-clean", "label": "sample-service-clean" }
+]

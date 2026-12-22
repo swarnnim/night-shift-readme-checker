@@ -1,0 +1,12 @@
+{
+  "name": "sample-service",
+  "version": "1.0.0",
+  "description": "Fixture service for the Night Shift README Checker. Its README says npm run demo, but package.json only defines demo:local.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo:local": "node index.js",
+    "start": "node index.js",
+    "lint": "node --check index.js"
+  }
+}
