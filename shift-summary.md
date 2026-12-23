@@ -1,22 +1,23 @@
 # Night Shift — 6-hour unattended run evidence (combined day, Wed 23 Dec 2026)
 
-Verification run: 23 Dec 2026 ~20:30 IST. The 24-pass target is verified on
+Verification run: 23 Dec 2026 ~20:30 IST; updated 20:38 IST when pass 33
+(pass-20261223-144005) completed. The 24-pass target is verified on
 combined day evidence, not on the current segment alone — the segment counter
 resets on every watchdog restart (VM reboots), so no single segment holds 24 passes.
 
 ## Totals
 
-- **Completed passes: 32** (pass reports `runs/pass-*.md`, one per pass)
+- **Completed passes: 33** (pass reports `runs/pass-*.md`, one per pass)
 - **Failed passes: 0** — every completed pass has both targets
   (`sample-service`, `sample-service-clean`) with status `succeeded`
 - **First pass:** pass-20261222-235221, started 2026-12-22T23:52:49.995Z
   (**05:22:50 IST, 23 Dec**), finished 2026-12-23T01:04:41.309Z (06:34:41 IST)
-- **Last completed pass:** pass-20261223-141530, started 2026-12-23T14:15:35.466Z
-  (19:45:35 IST), finished 2026-12-23T14:25:05.517Z (**19:55:05 IST**)
-- **Span first-start to last-finish: 14h 32m** (05:22:50 IST → 19:55:05 IST) —
+- **Last completed pass:** pass-20261223-144005, started 2026-12-23T14:40:12.411Z
+  (20:10:12 IST), finished 2026-12-23T15:04:53.764Z (**20:34:53 IST**)
+- **Span first-start to last-finish: 15h 12m** (05:22:50 IST → 20:34:53 IST) —
   well over the 6-hour requirement
-- Pass in progress at verification time (not counted): pass-20261223-144005,
-  started 14:40:12Z (20:10:12 IST), still running in the live segment
+- The live segment continues after this snapshot (pass 4/24 next); later passes
+  are not part of this evidence snapshot
 
 Every pass checked the same two target repos at the same commit
 `11a97328327bdbba8cf638a8226f3b51232cec68`. The recurring finding on every pass:
@@ -72,6 +73,7 @@ continuous across the restarts — only the 24-pass segment counter resets.
 | pass-20261223-133443 | 2026-12-23 13:34:50 | 2026-12-23 13:38:38 | succeeded |
 | pass-20261223-135238 | 2026-12-23 13:52:44 | 2026-12-23 14:00:30 | succeeded |
 | pass-20261223-141530 | 2026-12-23 14:15:35 | 2026-12-23 14:25:06 | succeeded |
+| pass-20261223-144005 | 2026-12-23 14:40:12 | 2026-12-23 15:04:54 | succeeded |
 
 Timestamps verified against each pass's `*.pass.json` (`startedAt`/`endedAt`)
 and its report file. The per-segment summary for the live segment is in
